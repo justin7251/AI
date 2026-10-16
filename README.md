@@ -7,6 +7,7 @@
 
 ## Experiments
 
+- [Digit Recognizer](experiments/digit-recognizer/) trains a bidirectional LSTM on handwritten digits. From the project directory, it reads `../resource/large_files/train.csv`.
 - [Fine-tuning 1](experiments/fine-tuning-1/) explores loading invoice datasets and preparing them for Donut fine-tuning.
 - [Donut receipt fine-tuning](experiments/fine-tuning-donut-receipt/) contains dependency notes for a receipt experiment.
 
